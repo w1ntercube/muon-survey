@@ -1,0 +1,30 @@
+{
+ "config": {
+  "L": 1.0,
+  "sigma": 1.0,
+  "beta": 0.95,
+  "T": 2000000
+ },
+ "results": [
+  {
+   "alpha": 0.1,
+   "steady_Eabs_grad": 0.42406612406579486
+  },
+  {
+   "alpha": 0.03,
+   "steady_Eabs_grad": 0.23008360008428558
+  },
+  {
+   "alpha": 0.01,
+   "steady_Eabs_grad": 0.1322832622831907
+  },
+  {
+   "alpha": 0.003,
+   "steady_Eabs_grad": 0.07130889030892637
+  },
+  {
+   "alpha": 0.001,
+   "steady_Eabs_grad": 0.04077012177010512
+  }
+ ]
+}

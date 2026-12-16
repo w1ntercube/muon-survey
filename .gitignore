@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+data/
+fashion_log*.txt
+mnist_log*.txt
+_summary.py
+results/muon_mnist_old_bug.json
+
+*.aux
+*.log
+*.out
+*.toc
+texput.log
